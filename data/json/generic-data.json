@@ -1281,6 +1281,7 @@
     "KillStreakFireParticle": "particles/ui/ui_topbar_killstreak.vpcf",
     "KothParams": {
         "KothRadius": 20.0,
+        "TrailingBonusFullDeficitPercent": 20.0,
         "KothEarlyWarningParticle": "particles/generic/koth_indicator.vpcf",
         "KothSpawnLocationParticle": "particles/generic/koth_rift_timer.vpcf",
         "KothOnSpawnParticle": "particles/generic/koth_comet_drop_endcap.vpcf",
@@ -1685,7 +1686,7 @@
             7400,
             9400,
             11600,
-            14000
+            14600
         ],
         "m_vecAPPerRound": [
             6,
@@ -1968,28 +1969,32 @@
                     "Normal": 40.0,
                     "Good": 60.0
                 },
-                "BucketName": "Tier 1"
+                "BucketName": "Tier 1",
+                "GoodItemPickRateThreshold": 15.0
             },
             "ModTier_2": {
                 "Buckets": {
                     "Normal": 60.0,
                     "Good": 40.0
                 },
-                "BucketName": "Tier 2"
+                "BucketName": "Tier 2",
+                "GoodItemPickRateThreshold": 10.0
             },
             "ModTier_3": {
                 "Buckets": {
                     "Normal": 60.0,
                     "Good": 40.0
                 },
-                "BucketName": "Tier 3"
+                "BucketName": "Tier 3",
+                "GoodItemPickRateThreshold": 5.0
             },
             "ModTier_4": {
                 "Buckets": {
                     "Normal": 65.0,
                     "Good": 35.0
                 },
-                "BucketName": "Tier 4"
+                "BucketName": "Tier 4",
+                "GoodItemPickRateThreshold": 5.0
             },
             "ModTier_5": {
                 "Buckets": {
