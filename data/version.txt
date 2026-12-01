@@ -1,9 +1,9 @@
-ClientVersion=6875
-ServerVersion=6875
+ClientVersion=6891
+ServerVersion=6891
 ProductName=citadel
 appID=1422450
 ServerAppID=1422460
 ToolsAppID=211
-SourceRevision=11280706
-VersionDate=Nov 26 2026
-VersionTime=22:34:43
+SourceRevision=11287645
+VersionDate=Nov 30 2026
+VersionTime=14:38:05

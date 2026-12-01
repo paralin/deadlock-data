@@ -49,7 +49,7 @@
     "BreakableSpawnTimeDesc": [
         {
             "InitialSpawnTime": 180,
-            "RespawnInterval": 180
+            "RespawnInterval": 165
         },
         {
             "InitialSpawnTime": 300,
@@ -57,11 +57,11 @@
         },
         {
             "InitialSpawnTime": 600,
-            "RespawnInterval": 180
+            "RespawnInterval": 165
         },
         {
             "InitialSpawnTime": 300,
-            "RespawnInterval": 180
+            "RespawnInterval": 165
         }
     ],
     "ColorEnemy": [
@@ -1573,7 +1573,7 @@
     ],
     "ObjectiveParams": {
         "GoldPerOrb": 0,
-        "NearPlayerSplitPct": 25.0,
+        "NearPlayerSplitPct": 40.0,
         "Tier1GoldKill": 1375,
         "Tier1GoldOrbs": 0,
         "Tier2GoldKill": 3675,
@@ -1583,7 +1583,10 @@
         "ShrinesGoldKill": 2000,
         "ShrinesGoldOrbs": 0,
         "PatronPhase1GoldKill": 0,
-        "PatronPhase1GoldOrbs": 0
+        "PatronPhase1GoldOrbs": 0,
+        "TrooperObjectiveDamageBonusStartTime": 600,
+        "TrooperObjectiveDamageBonusEndTime": 1800,
+        "TrooperObjectiveDamageBonusMaxPct": 25
     },
     "OutlineColorEnemy": [
         230,
@@ -1627,7 +1630,7 @@
         "RejuvinatorExpirationWarningTiming": 30,
         "RejuvinatorBuffDuration": 180,
         "RejuvinatorDropHeight": 500,
-        "RejuvinatorDropDuration": 7.5,
+        "RejuvinatorDropDuration": 6.5,
         "RejuvinatorDropCount": 3,
         "RejuvinatorDropSpreadRadius": 1000,
         "RejuvinatorDropWallClearance": 150,
